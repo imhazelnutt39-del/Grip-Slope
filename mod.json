@@ -1,0 +1,9 @@
+{
+  "geode": "6.0.0",
+  "gd": { "android": "2.2091" },
+  "id": "namakamu.grip-slope-semua",
+  "name": "Grip Slope Semua",
+  "version": "v1.0.0",
+  "developer": "NamaKamu",
+  "description": "Semua slope jadi grip slope saat level dimainkan."
+}
